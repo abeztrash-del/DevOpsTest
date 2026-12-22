@@ -54,7 +54,7 @@ Linux/macOS (or other single-config generators):
 Expected output:
 
 ```
-Hello, World!
+Hello World !!!!!
 ```
 
 ## Clean
